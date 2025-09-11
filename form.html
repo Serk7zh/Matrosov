@@ -5,11 +5,19 @@
     </head>
     <body>
         <h1>Форма</h1>
-        <form action="">
-            <label> Введите что-то:
-                <input type="text">
-            </label>
-            <input type="submit">
+        <form action="" method="post">
+            <p>Выберите язык программирования</p>
+            <select name="sel" id="">
+                <option value="php">PHP</option>
+                <option value="python">Питон</option>
+                <option value="java">Java</option>
+            </select>
+            <label> Введите логин: </label><br>
+                <input type="checkbox" name="check1" value="true">one<br>
+                <input type="checkbox" name="check2" value="true">two<br>
+                <input type="checkbox" name="check3" value="true">thee<br>
+            <input type="submit" value="Отправить">
+            <input type="reset" value="Отмена">
         </form>
     </body>
 </html>
