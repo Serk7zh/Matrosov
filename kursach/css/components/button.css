@@ -1,0 +1,18 @@
+.button {
+    display: inline-block;
+    padding: var(--space-md) var(--space-xl);
+    background-color: var(--color-text-heading);
+    color: var(--color-white);
+    border-radius: var(--radius-main);
+    font-size: var(--font-size-text-lg);
+    font-weight: 500;
+    border: none;
+    cursor: pointer;
+    text-align: center;
+    transition: background-color var(--transition-fast), transform var(--transition-fast);
+}
+
+.button:hover {
+    background-color: var(--color-bg-footer);
+    transform: translateY(-2px);
+}

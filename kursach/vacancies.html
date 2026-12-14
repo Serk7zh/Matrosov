@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вакансии — Koch Coffee</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo" aria-label="На главную">
+                <img src="img/cof3.jpg" alt="Логотип" style="height: 30px;">
+            </a>
+            <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu">
+                <ul class="menu__list">
+                    <li class="menu__item"><a href="index.html" class="menu__link">Главная</a></li>
+                    <li class="menu__item"><a href="menu.html" class="menu__link">Меню</a></li>
+                    <li class="menu__item"><a href="promotions.html" class="menu__link">Акции</a></li>
+                    <li class="menu__item"><a href="vacancies.html" class="menu__link menu__item_active">Вакансии</a></li>
+                    <li class="menu__item"><a href="reviews.html" class="menu__link">Отзывы</a></li>
+                    <li class="menu__item"><a href="index.html#contacts" class="menu__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+    <main class="main">
+        <section class="vacancies">
+            <div class="container">
+                <h1 class="vacancies__title">Список открытых вакансий</h1>
+                <div class="vacancies__list">
+                    <article class="vacancy-card">
+                        <figure class="vacancy-card__figure">
+                            <img src="img/vac1.png" alt="Бариста за работой" class="vacancy-card__image">
+                        </figure>
+                        <div class="vacancy-card__content">
+                            <h2 class="vacancy-card__title">Вакансия бариста</h2>
+                            <p class="vacancy-card__desc">Готовит кофе по стандартам, общается с гостями, следит за чистотой бара. Опыт не обязателен — научим. Гибкий график, бесплатный кофе, чаевые.</p>
+                            <p class="vacancy-card__info">Зарплата: 60000<br>Мест: 6/10</p>
+                        </div>
+                    </article>
+                    <article class="vacancy-card">
+                        <figure class="vacancy-card__figure">
+                            <img src="img/vac2.png" alt="Менеджер кофейни" class="vacancy-card__image">
+                        </figure>
+                        <div class="vacancy-card__content">
+                            <h2 class="vacancy-card__title">Вакансия менеджера</h2>
+                            <p class="vacancy-card__desc">Управляет командой, графиками, закупками и финансами. Отвечает за качество и атмосферу. Опыт в общепите от года. Оклад + бонусы за результат.</p>
+                            <p class="vacancy-card__info">Зарплата: 90000<br>Мест: 2/4</p>
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h3 class="footer__title">О нас</h3>
+                    <p>Лучшая кофейня в центре города. Спешелти кофе и уютная атмосфера.</p>
+                </div>
+                <div>
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="menu.html" class="footer__link">Меню</a></li>
+                        <li><a href="promotions.html" class="footer__link">Акции</a></li>
+                        <li><a href="vacancies.html" class="footer__link">Вакансии</a></li>
+                        <li><a href="reviews.html" class="footer__link">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a></li>
+                        <li><a href="mailto:hello@coffee.ru" class="footer__link">hello@coffee.ru</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Соцсети</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link">Telegram</a></li>
+                        <li><a href="#" class="footer__link">ВКонтакте</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Koch Coffee. Все права защищены.</p>
+                <p><a href="#" class="footer__link">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.header__burger');
+        const menu = document.querySelector('.menu');
+
+        if (burger && menu) {
+            burger.addEventListener('click', function() {
+                menu.classList.toggle('menu_open');
+            });
+        }
+    </script>
+</body>
+</html>

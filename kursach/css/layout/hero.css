@@ -1,0 +1,49 @@
+.hero {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 60dvh;
+    background-image: url('../../img/cof1.png');
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding: var(--space-xl) var(--space-md);
+}
+
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.hero .container {
+    position: relative;
+    z-index: 2;
+}
+
+.hero__title {
+    color: var(--color-text-heading);
+    font-size: clamp(2rem, 5vw, 4rem);
+    margin-bottom: var(--space-lg);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.3);
+}
+
+.hero__text {
+    color: white;
+}
+
+@media (min-width: 768px) {
+    .hero {
+        min-height: 70dvh;
+        background-attachment: fixed;
+    }
+}
+
+@media (min-width: 1200px) {
+    .hero {
+        min-height: 80dvh;
+    }
+}

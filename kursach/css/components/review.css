@@ -1,0 +1,124 @@
+.reviews {
+    padding-block: var(--space-xl);
+    text-align: center;
+}
+
+.reviews__title {
+    margin-bottom: var(--space-xl);
+}
+
+.reviews__grid {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--space-xl);
+}
+
+@media (min-width: 768px) {
+    .reviews__grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 40px;
+    }
+}
+
+.slider {
+    position: relative;
+    max-width: 800px;
+    margin: 0 auto;
+    overflow: hidden;
+    touch-action: pan-y;
+}
+
+.slider__input {
+    display: none;
+}
+
+.slider__inner {
+    display: flex;
+    transition: transform 0.4s ease-in-out;
+}
+
+.slider__slide {
+    flex: 0 0 100%;
+    width: 25%;
+    min-width: 0;
+    flex-shrink: 0;
+    padding: var(--space-sm);
+}
+
+.review-card {
+    background-color: var(--color-bg-header);
+    border-radius: var(--radius-main);
+    padding: var(--space-lg);
+    text-align: left;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    word-wrap: break-word;
+    overflow-wrap: break-word;
+}
+
+.review-card__rating {
+    font-size: 24px;
+    letter-spacing: 2px;
+    color: var(--color-text-main);
+    margin-bottom: var(--space-sm);
+    text-align: right;
+}
+
+.review-card__text {
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: var(--space-md);
+    flex-grow: 1;
+}
+
+.review-card__author {
+    font-size: var(--font-size-body);
+    font-weight: 700;
+    display: block;
+}
+
+.review-card_dark {
+    background-color: #8A5D3B;
+    color: var(--color-white);
+}
+.review-card_dark .review-card__rating {
+    color: var(--color-white);
+}
+
+#slide1:checked ~ .slider__inner { transform: translateX(0); }
+#slide2:checked ~ .slider__inner { transform: translateX(-100%); }
+#slide3:checked ~ .slider__inner { transform: translateX(-200%); }
+#slide4:checked ~ .slider__inner { transform: translateX(-300%); }
+
+.slider__controls {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: var(--space-lg);
+}
+
+.slider__dot {
+    width: 16px;
+    height: 16px;
+    border-radius: 50%;
+    background-color: #ccc;
+    cursor: pointer;
+    transition: background-color var(--transition-fast);
+}
+
+.slider__dot:hover {
+    background-color: var(--color-text-heading);
+}
+
+#slide1:checked ~ .slider__controls label[for="slide1"],
+#slide2:checked ~ .slider__controls label[for="slide2"],
+#slide3:checked ~ .slider__controls label[for="slide3"],
+#slide4:checked ~ .slider__controls label[for="slide4"] {
+    background-color: var(--color-text-heading);
+    transform: scale(1.0);
+}
+
+main {
+    flex: 1 0 auto;
+}

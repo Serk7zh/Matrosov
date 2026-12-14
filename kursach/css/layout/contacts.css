@@ -1,0 +1,34 @@
+.contacts {
+    padding-bottom: var(--space-2xl);
+}
+
+.contacts .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-xl);
+    align-items: center;
+}
+
+.contacts__info {
+    font-size: var(--font-size-text-lg);
+    line-height: 1.8;
+    text-align: center;
+    font-style: normal;
+}
+
+.contacts__map {
+    border-radius: var(--radius-main);
+    overflow: hidden;
+}
+
+.contacts__map-image {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+}
+
+@media (max-width: 768px) {
+    .contacts .container {
+        grid-template-columns: 1fr;
+    }
+}

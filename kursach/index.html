@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Кофейня Koch Coffee — Главная</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo" aria-label="На главную">
+                <img src="img/cof3.jpg" alt="Логотип Koch Coffee" style="height: 30px;">
+            </a>
+            <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <nav class="menu">
+                <ul class="menu__list">
+                    <li class="menu__item"><a href="index.html" class="menu__link menu__item_active">Главная</a></li>
+                    <li class="menu__item"><a href="menu.html" class="menu__link">Меню</a></li>
+                    <li class="menu__item"><a href="promotions.html" class="menu__link">Акции</a></li>
+                    <li class="menu__item"><a href="vacancies.html" class="menu__link">Вакансии</a></li>
+                    <li class="menu__item"><a href="reviews.html" class="menu__link">Отзывы</a></li>
+                    <li class="menu__item"><a href="contacts.html" class="menu__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="hero">
+            <div class="container hero__inner">
+                <h1 class="hero__title">Кофейня Koch Coffee</h1>
+                <p class="hero__text">Уютное место для быстрого кофе с собой или неспешного утра с фильтром.</p>
+            </div>
+        </section>
+        <section id="about" class="about">
+            <div class="container">
+                <figure class="about__figure">
+                    <img src="img/cof2.jpg" alt="Чашка кофе с латте-артом" class="about__image">
+                </figure>
+                <div class="about__content">
+                    <h2 class="about__title">О кофейне</h2>
+                    <p class="about__text">
+                        Уютная кофейня с ритмом большого города. Идеальное место для быстрого кофе с собой или неспешного утра с фильтром. Наша философия такова: Кофе - это ритуал заботы о себе. Только спешелти-зерно, честный вкус и гостеприимство.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <section id="contacts" class="contacts">
+            <div class="container">
+                <address class="contacts__info">
+                    📍 Адрес: ул. Невский, 22<br>
+                    🕐 Часы работы: Пн–Вс, 8:00–22:00<br>
+                    📞 Телефон: +7 (999) 123-45-67<br>
+                    📱 Соцсети: Telegram: @coffee_koch<br>
+                    ✉️ Email: hello@coffee.ru
+                </address>
+                <figure class="contacts__map">
+                    <img src="img/map.png" alt="Карта расположения кофейни" class="contacts__map-image">
+                </figure>
+            </div>
+        </section>
+        <section class="feedback-section">
+            <div class="container">
+                <h2 class="feedback-title">Остались вопросы?</h2>
+                
+                <form class="feedback-form" id="feedbackForm" novalidate>
+                    <div class="form__group" id="feedback-name-group">
+                        <label for="user-name" class="form__label form__label_required">Ваше имя</label>
+                        <input type="text" id="user-name" class="form__input" placeholder="Иван">
+                        <span class="feedback-error" style="color: var(--color-error); font-size: 13px; display: block; min-height: 16px;"></span>
+                    </div>
+                    <div class="form__group" id="feedback-email-group">
+                        <label for="user-email" class="form__label form__label_required">Email</label>
+                        <input type="email" id="user-email" class="form__input" placeholder="ivan@example.com">
+                        <span class="feedback-error" style="color: var(--color-error); font-size: 13px; display: block; min-height: 16px;"></span>
+                    </div>
+                    <button type="submit" class="feedback-btn">Отправить</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+        <!-- Модалка -->
+        <div id="successModal" class="modal">
+            <div class="modal__content">
+                <h2 class="modal__title">Успех!</h2>
+                <p class="modal__text">Спасибо! Ваш вопрос успешно отправлен.</p>
+                <button class="button modal__btn" id="closeModalBtn">Отлично</button>
+            </div>
+        </div>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h3 class="footer__title">О нас</h3>
+                    <p>Лучшая кофейня в центре города. Спешелти кофе и уютная атмосфера.</p>
+                </div>
+                <div>
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="menu.html" class="footer__link">Меню</a></li>
+                        <li><a href="promotions.html" class="footer__link">Акции</a></li>
+                        <li><a href="vacancies.html" class="footer__link">Вакансии</a></li>
+                        <li><a href="reviews.html" class="footer__link">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a></li>
+                        <li><a href="mailto:hello@coffee.ru" class="footer__link">hello@coffee.ru</a></li>
+                        <li><a href="contacts.html" class="footer__link">Как добраться</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Соцсети</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link" aria-label="Telegram">Telegram</a></li>
+                        <li><a href="#" class="footer__link" aria-label="VK">ВКонтакте</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Koch Coffee. Все права защищены.</p>
+                <p><a href="#" class="footer__link">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.header__burger');
+        const menu = document.querySelector('.menu');
+
+        if (burger && menu) {
+            burger.addEventListener('click', function() {
+                menu.classList.toggle('menu_open');
+            });
+        }
+    </script>
+    <script>
+     document.addEventListener('DOMContentLoaded', function() {
+        const form = document.getElementById('feedbackForm');
+        const modal = document.getElementById('successModal');
+        const closeModalBtn = document.getElementById('closeModalBtn');
+        
+        if (form) {
+            const nameInput = document.getElementById('user-name');
+            const emailInput = document.getElementById('user-email');
+            const nameGroup = document.getElementById('feedback-name-group');
+            const emailGroup = document.getElementById('feedback-email-group');
+            const nameError = nameGroup.querySelector('.feedback-error');
+            const emailError = emailGroup.querySelector('.feedback-error');
+
+            function validateName() {
+                const val = nameInput.value.trim();
+                if (!/^[А-Яа-яЁё]{2,25}$/.test(val)) {
+                    nameError.textContent = "Введите имя (только русские буквы, от 2 до 25 символов)";
+                    nameInput.style.borderColor = 'var(--color-error)';
+                    return false;
+                } else {
+                    nameError.textContent = "";
+                    nameInput.style.borderColor = '#E0E0E0';
+                    return true;
+                }
+            }
+
+            function validateEmail() {
+                const val = emailInput.value.trim();
+                if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)) {
+                    emailError.textContent = "Введите корректный email";
+                    emailInput.style.borderColor = 'var(--color-error)';
+                    return false;
+                } else {
+                    emailError.textContent = "";
+                    emailInput.style.borderColor = '#E0E0E0';
+                    return true;
+                }
+            }
+
+            nameInput.addEventListener('blur', validateName);
+            emailInput.addEventListener('blur', validateEmail);
+
+            form.addEventListener('submit', function(event) {
+                event.preventDefault(); 
+                
+                const isNameValid = validateName();
+                const isEmailValid = validateEmail();
+
+                if (isNameValid && isEmailValid) {
+                    if (modal) {
+                        modal.classList.add("modal_open"); 
+                        document.body.classList.add("no-scroll"); 
+                    }
+                    
+                    form.reset(); 
+                    nameError.textContent = "";
+                    emailError.textContent = "";
+                    nameInput.style.borderColor = '#E0E0E0';
+                    emailInput.style.borderColor = '#E0E0E0';
+                } else {
+                    if (!isNameValid) nameInput.focus();
+                    else if (!isEmailValid) emailInput.focus();
+                }
+            });
+
+            if (closeModalBtn && modal) {
+                closeModalBtn.addEventListener("click", function() {
+                    modal.classList.remove("modal_open");
+                    document.body.classList.remove("no-scroll");
+                });
+            }
+        }
+    });
+</script>
+</body>
+</html>

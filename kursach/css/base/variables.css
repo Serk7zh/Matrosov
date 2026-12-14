@@ -1,0 +1,38 @@
+:root {
+    --color-bg-main: #F7F3E3;
+    --color-bg-header: #DDB892;
+    --color-bg-footer: #DDB892;
+    --color-text-main: #292929;
+    --color-text-heading: #d3976f;
+    --color-white: #FFFFFF;
+    --color-focus: #4A90D9;
+    --color-error: #d32f2f;
+
+    --font-family-base: "Geologica", system-ui, sans-serif;
+
+    --font-size-nav: 14px;
+    --font-size-body: 16px;
+    --font-size-text-lg: 20px;
+    --font-size-footer: 14px;
+    --font-size-h1: clamp(2rem, 5vw, 4rem);
+    --font-size-h2: 32px;
+
+    --space-xs: 4px;
+    --space-sm: 8px;
+    --space-md: 16px;
+    --space-lg: 24px;
+    --space-xl: 40px;
+    --space-2xl: 80px;
+
+    --container-width: 1200px;
+    --container-padding: 16px;
+
+    --radius-sm: 8px;
+    --radius-main: 30px;
+    --radius-logo: 40px;
+    --shadow-sm: 0 4px 12px rgba(0,0,0,0.05);
+    --shadow-md: 0 8px 24px rgba(0,0,0,0.15);
+
+    --transition-fast: 0.2s ease;
+    --transition-base: 0.3s ease;
+}
