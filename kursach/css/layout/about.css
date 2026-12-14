@@ -1,0 +1,39 @@
+.about {
+    padding-block: var(--space-2xl);
+}
+
+.about .container {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+    align-items: center;
+}
+
+.about__figure {
+    border-radius: var(--radius-main);
+    overflow: hidden;
+    height: 400px;
+}
+
+.about__image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about__text {
+    font-size: var(--font-size-text-lg);
+    line-height: 1.6;
+}
+
+@media (max-width: 1024px) {
+    .about .container {
+        gap: 20px;
+    }
+}
+
+@media (max-width: 768px) {
+    .about .container {
+        grid-template-columns: 1fr;
+    }
+}

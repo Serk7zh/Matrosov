@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Меню — Koch Coffee</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo" aria-label="На главную">
+                <img src="img/cof3.jpg" alt="Логотип" style="height: 30px;">
+            </a>
+            <button class="header__burger" aria-label="Открыть меню" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <nav class="menu">
+                <ul class="menu__list">
+                    <li class="menu__item"><a href="index.html" class="menu__link">Главная</a></li>
+                    <li class="menu__item"><a href="menu.html" class="menu__link menu__item_active">Меню</a></li>
+                    <li class="menu__item"><a href="promotions.html" class="menu__link">Акции</a></li>
+                    <li class="menu__item"><a href="vacancies.html" class="menu__link">Вакансии</a></li>
+                    <li class="menu__item"><a href="reviews.html" class="menu__link">Отзывы</a></li>
+                    <li class="menu__item"><a href="index.html#contacts" class="menu__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="menu-page">
+            <div class="container">
+                <h1 class="menu-page__title">Меню</h1>
+                <div class="menu-grid">
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/cap.png" alt="Капучино" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Капучино</h3>
+                            <p class="card__desc">Идеальный баланс эспрессо и нежной молочной пены. Тёплый, обволакивающий, с лёгкой сладостью молока.</p>
+                            <p class="card__info">Объём: 200 / 300 мл<br>Цена: 220 / 260 ₽</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/lat.png" alt="Латте" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Латте</h3>
+                            <p class="card__desc">Мягкий и молочный, с тонким кофейным послевкусием. Самый нежный напиток в нашем меню.</p>
+                            <p class="card__info">Объём: 300 / 400 мл<br>Цена: 240 / 280 ₽</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/raf.png" alt="Раф" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Раф</h3>
+                            <p class="card__desc">Цветочный, бархатистый, с ванильной ноткой. Эспрессо, сливки и ванильный сахар — десерт в чашке.</p>
+                            <p class="card__info">Объём: 300 мл<br>Цена: 280 ₽</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/ess.png" alt="Эспрессо" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Эспрессо</h3>
+                            <p class="card__desc">Классика в чистом виде. Плотный, насыщенный, с бархатной пенкой крема. Для тех, кто ценит чистый вкус зерна.</p>
+                            <p class="card__info">Объём: 30 мл<br>Цена: 150 ₽</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/mak.png" alt="Макиато" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Макиато</h3>
+                            <p class="card__desc">Эспрессо с капелькой молочной пены. Маленький, но яркий — для тех, кто хочет попробовать зерно, но помягче.</p>
+                            <p class="card__info">Объём: 60 мл<br>Цена: 170 ₽</p>
+                        </div>
+                    </article>
+                    <article class="card">
+                        <figure class="card__figure">
+                            <img src="img/amer.png" alt="Американо" class="card__image">
+                        </figure>
+                        <div class="card__caption">
+                            <h3 class="card__title">Американо</h3>
+                            <p class="card__desc">Эспрессо с горячей водой. Мягкий и сбалансированный — идеален для неспешного утра или работы за ноутбуком.</p>
+                            <p class="card__info">Объём: 200 / 300 мл<br>Цена: 180 / 200 ₽</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div><h3 class="footer__title">О нас</h3><p>Лучшая кофейня в центре города. Спешелти кофе и уютная атмосфера.</p></div>
+                <div><h3 class="footer__title">Навигация</h3><ul class="footer__list"><li><a href="index.html" class="footer__link">Главная</a></li><li><a href="menu.html" class="footer__link">Меню</a></li><li><a href="promotions.html" class="footer__link">Акции</a></li><li><a href="vacancies.html" class="footer__link">Вакансии</a></li><li><a href="reviews.html" class="footer__link">Отзывы</a></li></ul></div>
+                <div><h3 class="footer__title">Контакты</h3><ul class="footer__list"><li><a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a></li><li><a href="mailto:hello@coffee.ru" class="footer__link">hello@coffee.ru</a></li></ul></div>
+                <div><h3 class="footer__title">Соцсети</h3><ul class="footer__list"><li><a href="#" class="footer__link">Telegram</a></li><li><a href="#" class="footer__link">ВКонтакте</a></li></ul></div>
+            </div>
+            <div class="footer__bottom"><p>© 2026 Koch Coffee. Все права защищены.</p><p><a href="#" class="footer__link">Политика конфиденциальности</a></p></div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.header__burger');
+        const menu = document.querySelector('.menu');
+
+        if (burger && menu) {
+            burger.addEventListener('click', function() {
+                menu.classList.toggle('menu_open');
+            });
+        }
+    </script>
+</body>
+</html>

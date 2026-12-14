@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Отзывы — Koch Coffee</title>
+    <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header__container">
+            <a href="index.html" class="header__logo" aria-label="На главную">
+                <img src="img/cof3.jpg" alt="Логотип" style="height: 30px;">
+            </a>
+            <button class="header__burger" aria-label="Открыть меню" aria-expanded="false"><span></span><span></span><span></span></button>
+            <nav class="menu">
+                <ul class="menu__list">
+                    <li class="menu__item"><a href="index.html" class="menu__link">Главная</a></li>
+                    <li class="menu__item"><a href="menu.html" class="menu__link">Меню</a></li>
+                    <li class="menu__item"><a href="promotions.html" class="menu__link">Акции</a></li>
+                    <li class="menu__item"><a href="vacancies.html" class="menu__link">Вакансии</a></li>
+                    <li class="menu__item"><a href="reviews.html" class="menu__link menu__item_active">Отзывы</a></li>
+                    <li class="menu__item"><a href="index.html#contacts" class="menu__link">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="main">
+        <section class="reviews">
+            <div class="container">
+                <h1 class="reviews__title">Наши отзывы</h1>
+                <div class="slider">
+                    <input type="radio" name="slider" id="slide1" class="slider__input" checked>
+                    <input type="radio" name="slider" id="slide2" class="slider__input">
+                    <input type="radio" name="slider" id="slide3" class="slider__input">
+                    <input type="radio" name="slider" id="slide4" class="slider__input">
+                    <div class="slider__inner">
+                        <div class="slider__slide">
+                            <article class="review-card">
+                                <div class="review-card__rating">☆☆☆☆☆</div>
+                                <p class="review-card__text">Лучший фильтр в районе! Захожу каждое утро перед работой — бариста уже знает мой заказ. Быстро, вкусно, по-домашнему уютно.</p>
+                                <span class="review-card__author">-Анна</span>
+                            </article>
+                        </div>
+                        <div class="slider__slide">
+                            <article class="review-card review-card_dark">
+                                <div class="review-card__rating">☆☆☆☆☆</div>
+                                <p class="review-card__text">Пробовал много кофеен, но здесь особенная атмосфера. Зерно свежее, капучино идеальный. Отдельное спасибо за овсяное молоко без наценки!</p>
+                                <span class="review-card__author">-Дмитрий</span>
+                            </article>
+                        </div>
+                        <div class="slider__slide">
+                            <article class="review-card">
+                                <div class="review-card__rating">☆☆☆☆☆</div>
+                                <p class="review-card__text">Уютное место, где можно поработать за ноутбуком. Wi-Fi стабильный, розетки есть, кофе невероятный. Круассаны — отдельная любовь.</p>
+                                <span class="review-card__author">-Мария</span>
+                            </article>
+                        </div>
+                        <div class="slider__slide">
+                            <article class="review-card review-card_dark">
+                                <div class="review-card__rating">☆☆☆☆☆</div>
+                                <p class="review-card__text">Хожу сюда с друзьями по выходным. Персонал приветливый, всегда подскажут, что выбрать. Koch Coffee стал нашим местом силы.</p>
+                                <span class="review-card__author">-Сергей</span>
+                            </article>
+                        </div>
+                    </div>
+                    <div class="slider__controls">
+                        <label for="slide1" class="slider__dot" aria-label="Отзыв 1"></label>
+                        <label for="slide2" class="slider__dot" aria-label="Отзыв 2"></label>
+                        <label for="slide3" class="slider__dot" aria-label="Отзыв 3"></label>
+                        <label for="slide4" class="slider__dot" aria-label="Отзыв 4"></label>
+                    </div>
+
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__grid">
+                <div>
+                    <h3 class="footer__title">О нас</h3>
+                    <p>Лучшая кофейня в центре города. Спешелти кофе и уютная атмосфера.</p>
+                </div>
+                <div>
+                    <h3 class="footer__title">Навигация</h3>
+                    <ul class="footer__list">
+                        <li><a href="index.html" class="footer__link">Главная</a></li>
+                        <li><a href="menu.html" class="footer__link">Меню</a></li>
+                        <li><a href="promotions.html" class="footer__link">Акции</a></li>
+                        <li><a href="vacancies.html" class="footer__link">Вакансии</a></li>
+                        <li><a href="reviews.html" class="footer__link">Отзывы</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Контакты</h3>
+                    <ul class="footer__list">
+                        <li><a href="tel:+79991234567" class="footer__link">+7 (999) 123-45-67</a></li>
+                        <li><a href="mailto:hello@coffee.ru" class="footer__link">hello@coffee.ru</a></li>
+                        <li><a href="contacts.html" class="footer__link">Как добраться</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="footer__title">Соцсети</h3>
+                    <ul class="footer__list">
+                        <li><a href="#" class="footer__link" aria-label="Telegram">Telegram</a></li>
+                        <li><a href="#" class="footer__link" aria-label="VK">ВКонтакте</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2026 Koch Coffee. Все права защищены.</p>
+                <p><a href="#" class="footer__link">Политика конфиденциальности</a></p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const burger = document.querySelector('.header__burger');
+        const menu = document.querySelector('.menu');
+
+        if (burger && menu) {
+            burger.addEventListener('click', function() {
+                menu.classList.toggle('menu_open');
+            });
+        }
+    </script>
+</body>
+</html>
